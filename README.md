@@ -39,3 +39,8 @@ All paths inside the notebooks are relative to `notebooks/`, so run them from th
 ## Data
 
 There is no external data. Every reference is either a manufactured exact solution (the rod and the plate of Stage 1), an analytical solution (the channel flow and the Stefan front of Stage 2), or the notebook's own classical solver: finite differences for the fuel pin and the steady conduction problem, and a finite-volume Darcy solver that generates the training pairs of Stage 4.
+
+
+## Licence
+
+The code I wrote in this repository is under the MIT License; see `LICENSE`.
